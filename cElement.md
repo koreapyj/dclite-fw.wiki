@@ -1,7 +1,7 @@
 cElement는 새로운 element 또는 텍스트 노드를 생성하고 노드에 삽입하거나 기존 노드를 치환합니다.
 
 # 문법
-`HTMLElement _insertedNode_ = cElement(_tagName_, _insertReference_[, _property_, _onclick_]);`
+<pre>var <i>insertedNode</i> = cElement(<i>tagName</i>, <i>insertReference</i>[, <i>property</i>, <i>onclick</i>]);</pre>
 
 ## Parameters
 **tagName**
