@@ -8,6 +8,8 @@ cElement는 새로운 element 또는 텍스트 노드를 생성하고 노드에 
 
 &nbsp;&nbsp;&nbsp;&nbsp;생성할 element의 태그입니다.
 
+&nbsp;&nbsp;&nbsp;&nbsp;null, false, "" 등 not 연산자(!)에 의해 false로 간주되는 값이 설정될 경우 TextNode로 삽입됩니다. 이 경우 property에는 string만 올 수 있으며 onclick은 무시됩니다.
+
 **insertReference**
 
 &nbsp;&nbsp;&nbsp;&nbsp;삽입 위치입니다.
